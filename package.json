@@ -1,0 +1,17 @@
+{
+  "name": "life-manager",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Life Manager - tasks, goals, expenses and calendar in one MERN app",
+  "scripts": {
+    "setup": "npm install && npm install --prefix server && npm install --prefix client && node scripts/init-env.js",
+    "dev": "concurrently -n server,client -c blue,green \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "start": "npm start --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}
